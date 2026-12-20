@@ -1,0 +1,4 @@
+.env
+movie_lines.json
+__pycache__/
+*.pyc
